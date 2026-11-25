@@ -11,7 +11,7 @@ China has no national treatment price list. This dataset puts official caps and 
 
 - Primary currency: CNY. USD approximations at **1 USD = 6.6681 CNY** (ECB rate, 2026-10-26).
 - License: **CC BY 4.0**.
-- Publisher: ChinaHealth, https://chinahealth.info (independent; sells no services, takes no commissions).
+- Publisher: ChinaHealth, https://chinahealth.info. The data is free to use. No hospital pays to be listed, and fees never change the price data. Disclosure: "Some licensed private hospitals may pay ChinaHealth a referral fee. When one applies, we name it on your written quote. We only sign agreements that require the hospital to charge you the same price as patients who come directly. We take no money from public hospitals or from any doctor or staff member."
 
 ## Files
 

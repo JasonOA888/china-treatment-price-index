@@ -6,7 +6,7 @@ Version 1.0.0. Data checked 2026-10-27. Publisher: ChinaHealth (https://chinahea
 
 China has no single national price list for treatments. Prices are set by provincial and city healthcare security bureaus, by hospitals for VIP (特需) services, and freely by private hospitals. This index collects published prices for 41 procedures that foreigners commonly seek, in one machine-readable file. Each figure has a named source, a publication date, the date we checked it, and a confidence rating.
 
-ChinaHealth sells no medical services and takes no commissions. Nothing in this dataset is a quote, an offer or medical advice.
+ChinaHealth price information is free. No hospital pays to be listed, and fees never change the price data. Disclosure: "Some licensed private hospitals may pay ChinaHealth a referral fee. When one applies, we name it on your written quote. We only sign agreements that require the hospital to charge you the same price as patients who come directly. We take no money from public hospitals or from any doctor or staff member." Nothing in this dataset is a quote, an offer or medical advice.
 
 ## 2. What a record is
 
