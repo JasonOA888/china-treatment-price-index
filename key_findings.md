@@ -1,6 +1,6 @@
-# Key findings: ChinaHealth Open China Treatment Price Index 2026 (v1)
+# Key findings: ChinaHealth Treatment Price Index 2026 (v1.2.2)
 
-All USD figures at 1 USD = 6.6681 CNY (2026-10-26), rounded per METHODOLOGY. Record IDs refer to `china_price_index_2026_v1.csv`. Patient-reported figures are not used here.
+Checked against data version 1.2.2 (115 records, 41 procedures): every figure below matches the 1.2.2 records, and no price has changed since 1.0.0. All USD figures at 1 USD = 6.6681 CNY (2026-10-26), rounded per METHODOLOGY. Record IDs refer to `china_price_index_2026_v1.2.2.csv` (ids are stable across versions). Patient-reported figures are not used here. Findings 1 to 4 use only records with `headline_eligible = true` (complete, published prices). Finding 5 compares drug list prices, which are `price_scope = component` records and so never set a headline bound for CAR-T; read it as a drug price comparison, not a treatment cost.
 
 1. **A public all-inclusive laparoscopic gallbladder removal in Shenzhen costs CNY 14,100 (about $2,100), below even the US Medicare national average of $3,661 to $6,807, while Shanghai private hospitals list CNY 45,000 to 90,000 (about $6,700 to $13,500).**
    Sources: HKU-Shenzhen Hospital package list 2025-06-04 (cpi26-075); Jiahui fee schedule 2024-01-15 (cpi26-077); Shanghai United Family bundle (cpi26-078); CMS Procedure Price Lookup, CPT 47562.
@@ -20,4 +20,4 @@ All USD figures at 1 USD = 6.6681 CNY (2026-10-26), rounded per METHODOLOGY. Rec
 
 5. **CAR-T list prices in China are CNY 999,000 to 1.29 million per infusion (about $149,800 to $193,500), roughly 40% of US list prices of $373,000 to $475,000.**
    Sources: Int J Health Policy Manag 2024, PMC11365067 (cpi26-015); EBMT/EHA CAR-T Cell Handbook, NBK584170.
-   *Caveat:* Drug price only, different products in each country, and hospital care is extra; foreign patients have reported different all-in prices (cpi26-017, low confidence).
+   *Caveat:* Drug price only (`price_scope = component`), different products in each country, and hospital care is extra. The CAR-T `headline` object uses an expert estimate (basis `estimate`) instead; news and patient figures (cpi26-017, cpi26-018) are listed but not used.

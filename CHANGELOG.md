@@ -1,3 +1,12 @@
+## Unreleased (documentation, to ship with 1.3.0)
+
+Documentation only; no data file changes. Staged on branch `docs/v1.3.0-docs`, to be released together with the next real data update across GitHub, Zenodo, Hugging Face and Kaggle.
+
+- `DATASHEET.md`, `METHODOLOGY.md`, `方法说明.md`: counts brought up to 1.2.2 (115 records, 41 procedures; tiers a 53, b 14, c 39, u 9; 6 USD-converted records, was 5), new section on `price_scope`, `evidence`, `headline_eligible`, `where_label`, `hospital_slug`, `scope_note` and the per-procedure `headline` object, citation updated to version 1.2.2 and DOI 10.5281/zenodo.25154516. The English and Chinese methodology now have the same sections.
+- `key_findings.md`: checked against 1.2.2 (all five findings unchanged), record ids now refer to the 1.2.2 CSV, CAR-T caveat explains the component scope and estimate headline.
+- `schema.ts`: adds `PriceScope`, `Evidence`, `WhereLabel`, the six 1.2.2 record fields, the `Headline` object and the new metadata keys (all optional, so 1.2.1 files still parse; both 1.2.1 and 1.2.2 JSON validated).
+- `README.md`: release tag line now says latest `v1.2.2`; key findings row updated.
+
 ## 1.2.2 (released 2026-12-13) - data checked 2026-10-31
 
 Scope and evidence fields only. 115 records, the same ids in the same order: no price changed, no other value of 1.2.1 changed, no records added or removed.
