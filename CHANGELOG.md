@@ -1,3 +1,20 @@
+## 1.2.2 (released 2026-12-13) - data checked 2026-10-31
+
+Scope and evidence fields only. 115 records, the same ids in the same order: no price changed, no other value of 1.2.1 changed, no records added or removed.
+
+### Added (schema, backward compatible)
+- `price_scope`, `evidence` and `where_label` on every record. `price_scope`: complete 104, component 6, partial 4, trip_total 1. `evidence`: published 99, patient_case 9, estimate 3, news_general 2, quote 2. `where_label` says where the price applies, in words: at a private hospital 39, at a public hospital 28, in official or study data 25, at an international or VIP department 14, hospital not named 9.
+- `headline_eligible` on every record: true on 93 (a complete price that is published, or one of the three expert estimates, which a headline keeps apart), false on 22 (a price that is not for the whole service, or a patient case, a quote or a news figure).
+- `hospital_slug`: the page of that hospital on chinahealth.info where the site has one (60 records, 15 hospitals); null otherwise.
+- `scope_note`, on the 11 records whose price is not for the whole service: what the price covers.
+- The vocabularies are in the JSON, under `metadata.price_scope` and `metadata.evidence`; the rule a headline follows is `metadata.headline_rule`.
+- A `headline` object on each of the 41 procedures: the bounds a headline may show (`cny_low`, `cny_high`) with their `basis` and `record_ids`. `basis` is `none` on the 3 procedures no record of which a headline may use, and `estimate` on the 1 whose only such record is an expert estimate; an estimate is kept apart under `estimate` (3 procedures); 1 procedure carries `public_parts_sum`, a sum of published parts that is not a quoted total.
+- `metadata.name` is ChinaHealth Treatment Price Index 2026; `metadata.date_checked` is 2026-10-31.
+
+### Unchanged
+- Every value every record had in 1.2.1: prices, USD approximations at 1 USD = 6.6681 CNY, sources, publication and check dates, confidence, notes.
+- 41 procedures; counts by tier a 53, b 14, c 39, u 9.
+
 ## 1.2.1 (released 2026-10-29) - data checked 2026-10-29
 
 Errata only. 115 records, no prices changed, no records added or removed.

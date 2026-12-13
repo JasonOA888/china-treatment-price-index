@@ -2,13 +2,9 @@ cff-version: 1.2.1
 message: "If you use this dataset, please cite it as below."
 type: dataset
 title: "ChinaHealth Treatment Price Index 2026"
-version: 1.2.1
+version: 1.2.2
 doi: "10.5281/zenodo.23684544"
-identifiers:
-  - type: doi
-    value: "10.5281/zenodo.23735656"
-    description: "Version 1.2.1"
-date-released: 2026-10-29
+date-released: 2026-12-13
 license: CC-BY-4.0
 authors:
   - name: "ChinaHealth"
