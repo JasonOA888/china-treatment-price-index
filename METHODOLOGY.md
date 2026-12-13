@@ -6,7 +6,7 @@ Version 1.0.0. Data checked 2026-10-27. Publisher: ChinaHealth (https://chinahea
 
 China has no single national price list for treatments. Prices are set by provincial and city healthcare security bureaus, by hospitals for VIP (特需) services, and freely by private hospitals. This index collects published prices for 41 procedures that foreigners commonly seek, in one machine-readable file. Each figure has a named source, a publication date, the date we checked it, and a confidence rating.
 
-ChinaHealth price information is free. No hospital pays to be listed, and fees never change the price data. Disclosure: "Some licensed private hospitals may pay ChinaHealth a referral fee. When one applies, we name it on your written quote. We only sign agreements that require the hospital to charge you the same price as patients who come directly. We take no money from public hospitals or from any doctor or staff member." Nothing in this dataset is a quote, an offer or medical advice.
+Price information and email questions on ChinaHealth are free. ChinaHealth offers optional paid services for individual patients, listed at https://chinahealth.info/services. Nothing in this dataset is a quote, an offer or medical advice.
 
 ## 2. What a record is
 
@@ -82,7 +82,7 @@ Medicare amounts are a payment floor: commercial and cash prices are usually hig
 
 ## 11. Corrections policy
 
-Email corrections with a source link to the ChinaHealth contact on chinahealth.info, or open a GitHub issue. We check every report, correct or remove the record, bump the patch version (1.0.x), and log the change in the README changelog with the record ID. We do not accept payment or listings in exchange for edits.
+Email corrections with a source link to the ChinaHealth contact on chinahealth.info, or open a GitHub issue. We check every report, correct or remove the record, bump the patch version (1.0.x), and log the change in the README changelog with the record ID. Records are changed only on the evidence of a source.
 
 ## 12. License and citation
 
