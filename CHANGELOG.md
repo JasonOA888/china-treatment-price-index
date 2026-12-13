@@ -6,6 +6,8 @@ Documentation only; no data file changes. Staged on branch `docs/v1.3.0-docs`, t
 - `key_findings.md`: checked against 1.2.2 (all five findings unchanged), record ids now refer to the 1.2.2 CSV, CAR-T caveat explains the component scope and estimate headline.
 - `schema.ts`: adds `PriceScope`, `Evidence`, `WhereLabel`, the six 1.2.2 record fields, the `Headline` object and the new metadata keys (all optional, so 1.2.1 files still parse; both 1.2.1 and 1.2.2 JSON validated).
 - `README.md`: release tag line now says latest `v1.2.2`; key findings row updated.
+- `README.md`, `DATASHEET.md`, `METHODOLOGY.md`, `方法说明.md`: the old referral-fee disclosure and hospital-payment wording removed; replaced with the wording on chinahealth.info/about (price information and email questions are free; optional paid services for patients are listed at https://chinahealth.info/services).
+- `GAPS.md`: rewritten for 1.2.2 (115 records, 41 procedures): tier gaps recounted, gaps closed by 1.2.0 removed, headline gaps added.
 
 ## 1.2.2 (released 2026-12-13) - data checked 2026-10-31
 
