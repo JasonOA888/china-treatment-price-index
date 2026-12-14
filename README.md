@@ -54,7 +54,7 @@ const data = PriceIndexFile.parse(JSON.parse(fs.readFileSync("china_price_index_
 
 ## Publishing notes
 
-- **GitHub:** repository root as is. Add a release tag per version (latest `v1.2.1`).
+- **GitHub:** repository root as is. Add a release tag per version (latest `v1.2.2`).
 - **Zenodo:** connect the GitHub repo, or upload the CSV, JSON, METHODOLOGY.md, 方法说明.md, DATASHEET.md and CITATION.cff. Resource type: Dataset. License: CC BY 4.0. Zenodo issues the DOI; add it to CITATION.cff afterwards.
 - **Kaggle / Hugging Face:** upload the CSV and JSON; paste the DATASHEET as the dataset card; set license CC BY 4.0.
 
